@@ -1,0 +1,31 @@
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <h1>Todo List</h1>
+
+        <form onsubmit="createTodo(event)">
+            <div class="input-box">
+                <input type="text" id="todo" placeholder="What’s your plan today?" required>
+                <button type="submit">＋</button>
+            </div>
+        </form>
+
+        <div id="result" class="todo-list"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
